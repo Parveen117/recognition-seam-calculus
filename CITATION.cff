@@ -14,4 +14,4 @@ keywords:
   - clock-free differentiation
   - target-blind quotient
   - stable repair
-license: "NOASSERTION"
+license: "BSD-3-Clause"
