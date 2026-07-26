@@ -18,7 +18,8 @@ The repository must remain private until every required item is closed.
 - [x] No private MP, EMK, UGD, patent, device, laboratory or RH files are included.
 - [x] The compatibility witness is a self-contained finite example.
 - [ ] Human legal/IP review completed.
-- [ ] Public software and documentation licence selected.
+- [x] BSD-3-Clause software and documentation licence selected and committed.
+- [x] Patent and excluded-research boundary notice committed.
 
 ## Release gates
 
