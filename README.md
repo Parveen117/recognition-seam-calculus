@@ -74,6 +74,16 @@ See [`docs/PAPER_MAPPING.md`](docs/PAPER_MAPPING.md) for the exact paper-to-code
 mapping and [`docs/PUBLIC_RELEASE_CHECKLIST.md`](docs/PUBLIC_RELEASE_CHECKLIST.md)
 for the gates that must close before public visibility.
 
+## Licence
+
+The included software, notebooks, tests, documentation, and machine-readable
+examples are distributed under the **BSD 3-Clause License**. See [`LICENSE`](LICENSE).
+
+The licence grants copyright permissions for material actually included in this
+repository. It contains no express patent grant and grants no rights in excluded
+private research material. See [`PATENT_NOTICE.md`](PATENT_NOTICE.md) for the
+patent and research-rights boundary.
+
 ## Claim boundary
 
 This repository does not include private MP, EMK, UGD, patent, device,
@@ -88,5 +98,5 @@ lawful compatibility projection; it does not publish private continuum data.
 ## Status
 
 Private release candidate under construction. Public release requires passing
-CI, independent proof/code review, legal and intellectual-property review, a
-selected licence, and insertion of the final paper and archive metadata.
+CI, independent proof/code review, legal and intellectual-property review, and
+insertion of the final paper and archive metadata.
