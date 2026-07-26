@@ -11,15 +11,16 @@ ORCID: 0009-0005-6948-209X
 ## Purpose
 
 This repository contains deterministic, machine-verifiable finite examples used
-in the Recognition-Seam Calculus paper. It is a reproducibility companion, not a
-second foundational manuscript and not a public mirror of the private research
-programme.
+in version 0.7 of the Recognition-Seam Calculus paper. It is a reproducibility
+companion, not a second foundational manuscript and not a public mirror of the
+private research programme.
 
-The first release candidate reproduces:
+Release v0.1.0 reproduces:
 
 1. nonlinear phase-seam memory holonomy on `T^2 x Z`;
 2. target-blind birth and loss under quotient transport;
-3. the exact degree-five `50/45/5` ordered-product calibration;
+3. the degree-five `50/45/5` invariant calibration in canonical rank coordinates,
+   together with the exact split-occurrence restriction matrix;
 4. generated-ledger admissibility and prior-declaration checks;
 5. a self-contained compatibility projection whose pairing changes from
    `15/4` to `-1/4`.
@@ -30,9 +31,9 @@ The first release candidate reproduces:
 PHASE RETURN                         true
 MEMORY HOLONOMY                      (0,0,1)
 TARGET-BLIND REPAIR RANKS            2 -> 1 -> 2
-ORDERED-PRODUCT DIMENSIONS           50 / 45 / 5
+ORDERED-PRODUCT INVARIANTS           50 / 45 / 5
 SPLIT-OCCURRENCE DETERMINANT         -2592
-REPAIRED OBSERVATION RANK            50
+CANONICAL REPAIRED RANK              50
 RAW / COMPATIBLE PAIRING             15/4 -> -1/4
 RETROSPECTIVE LEDGER CANCELLATION    rejected
 ```
@@ -50,7 +51,7 @@ python -m pytest -q
 Generate deterministic machine-readable evidence:
 
 ```bash
-python scripts/generate_release.py --output release/v0.1.0-rc1
+python scripts/generate_release.py --output release/v0.1.0
 ```
 
 Open the notebook:
@@ -65,14 +66,14 @@ jupyter notebook notebooks/rsc_reproducibility.ipynb
 src/rsc_examples/       exact finite example implementations
 scripts/                deterministic release generator
 notebooks/              notebook-first reproduction
-release/v0.1.0-rc1/     frozen JSON evidence and SHA-256 manifest
+release/v0.1.0/         frozen JSON evidence and SHA-256 manifest
 tests/                  automated theorem-calibration checks
-docs/                   paper mapping, claim scope and release gates
+docs/                   paper mapping, claim scope and release audit
 ```
 
-See [`docs/PAPER_MAPPING.md`](docs/PAPER_MAPPING.md) for the exact paper-to-code
-mapping and [`docs/PUBLIC_RELEASE_CHECKLIST.md`](docs/PUBLIC_RELEASE_CHECKLIST.md)
-for the gates that must close before public visibility.
+See [`docs/PAPER_MAPPING.md`](docs/PAPER_MAPPING.md) for the paper-to-code
+mapping and [`docs/RELEASE_AUDIT_V0_1_0.md`](docs/RELEASE_AUDIT_V0_1_0.md) for
+the publication audit.
 
 ## Licence
 
@@ -91,12 +92,19 @@ laboratory, RH, or proprietary calibration material. It does not prove an open
 conjecture, establish a new physical law, or promote finite computation into a
 continuum theorem.
 
+The `45 x 50` collapse map in the ordered-product module is a canonical rank
+normal form. The released computation certifies the published dimensions,
+rank, blind dimension, exact split-occurrence restriction matrix and determinant;
+it does not claim to reconstruct an unpublished full coordinate matrix.
+
 The compatibility sign-reversal module is a self-contained finite algebraic
 witness. It demonstrates why a raw channel packet may be misleading before
-lawful compatibility projection; it does not publish private continuum data.
+compatibility projection; it does not publish private continuum data.
 
-## Status
+## Publication status
 
-Private release candidate under construction. Public release requires passing
-CI, independent proof/code review, legal and intellectual-property review, and
-insertion of the final paper and archive metadata.
+Release v0.1.0 is prepared for public inspection. Local deterministic validation
+passes with six tests and a clean working tree. The GitHub Actions workflow is
+committed for Python 3.10, 3.11 and 3.12; because private-runner jobs failed
+before executing any step, the workflow must be rerun immediately after public
+visibility is enabled. The arXiv identifier will be added after assignment.
