@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from fractions import Fraction
 from typing import Iterable, Literal
 
-from sympy import Rational, log, pi, simplify
+from sympy import Rational, log, pi
 
 SourceKind = Literal["constitutive", "control", "reference", "topological"]
 _ALLOWED_SOURCES = {"constitutive", "control", "reference", "topological"}
@@ -63,10 +63,10 @@ def van_der_waals_rectangle_work(
     volume_1: Rational,
     excluded_volume: Rational,
 ):
-    """Exact constitutive loop integral R(T1-T0) log((V1-b)/(V0-b))."""
+    """Return R(T1-T0) log((V1-b)/(V0-b)) without hiding its factors."""
     if not (volume_0 > excluded_volume and volume_1 > excluded_volume):
         raise ValueError("The van der Waals domain requires V0,V1 > b")
-    return simplify(
+    return (
         gas_constant
         * (temperature_1 - temperature_0)
         * log((volume_1 - excluded_volume) / (volume_0 - excluded_volume))
