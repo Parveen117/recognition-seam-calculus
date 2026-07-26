@@ -21,7 +21,7 @@ def generate_release(output_dir: Path) -> dict[str, object]:
 
     manifest = {
         "schema": "rsc.release_manifest.v1",
-        "release": "v0.1.0-rc1",
+        "release": "v0.1.0",
         "files": [
             {
                 "path": path.name,
@@ -41,7 +41,7 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("release/v0.1.0-rc1"),
+        default=Path("release/v0.1.0"),
         help="Directory for deterministic release evidence",
     )
     args = parser.parse_args()
