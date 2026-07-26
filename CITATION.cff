@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the exact release tag and commit used."
+title: "Recognition-Seam Calculus: Computational Companion"
+type: software
+authors:
+  - family-names: Dabas
+    given-names: Monty
+    orcid: "https://orcid.org/0009-0005-6948-209X"
+repository-code: "https://github.com/Parveen117/recognition-seam-calculus"
+version: "0.1.0-dev"
+date-released: "2026-07-26"
