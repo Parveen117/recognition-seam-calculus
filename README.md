@@ -2,34 +2,109 @@
 
 Computational companion to:
 
-**Recognition-Seam Calculus Without an External Clock:
-Transition Differentials, Composition Residues, and Stable Repair**
+**Recognition-Seam Calculus Without an External Clock: Transition Differentials,
+Composition Residues, and Stable Repair**
 
 Author: Monty Dabas  
 ORCID: 0009-0005-6948-209X
 
 ## Purpose
 
-This repository contains deterministic, machine-verifiable finite examples
-used in the Recognition-Seam Calculus paper.
+This repository contains deterministic, machine-verifiable finite examples used
+in version 0.7 of the Recognition-Seam Calculus paper. It is a reproducibility
+companion, not a second foundational manuscript and not a public mirror of the
+private research programme.
 
-The planned first release will reproduce:
+Release v0.1.0 reproduces:
 
 1. nonlinear phase-seam memory holonomy on `T^2 x Z`;
 2. target-blind birth and loss under quotient transport;
-3. the degree-five `50/45/5` ordered-product calibration;
-4. generated-ledger admissibility and prior-declaration checks.
+3. the degree-five `50/45/5` invariant calibration in canonical rank coordinates,
+   together with the exact split-occurrence restriction matrix;
+4. generated-ledger admissibility and prior-declaration checks;
+5. a self-contained compatibility projection whose pairing changes from
+   `15/4` to `-1/4`.
+
+## Exact headline results
+
+```text
+PHASE RETURN                         true
+MEMORY HOLONOMY                      (0,0,1)
+TARGET-BLIND REPAIR RANKS            2 -> 1 -> 2
+ORDERED-PRODUCT INVARIANTS           50 / 45 / 5
+SPLIT-OCCURRENCE DETERMINANT         -2592
+CANONICAL REPAIRED RANK              50
+RAW / COMPATIBLE PAIRING             15/4 -> -1/4
+RETROSPECTIVE LEDGER CANCELLATION    rejected
+```
+
+## Install and test
+
+From the repository root:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -e . pytest
+python -m pytest -q
+```
+
+Generate deterministic machine-readable evidence:
+
+```bash
+python scripts/generate_release.py --output release/v0.1.0
+```
+
+Open the notebook:
+
+```bash
+jupyter notebook notebooks/rsc_reproducibility.ipynb
+```
+
+## Repository map
+
+```text
+src/rsc_examples/       exact finite example implementations
+scripts/                deterministic release generator
+notebooks/              notebook-first reproduction
+release/v0.1.0/         frozen JSON evidence and SHA-256 manifest
+tests/                  automated theorem-calibration checks
+docs/                   paper mapping, claim scope and release audit
+```
+
+See [`docs/PAPER_MAPPING.md`](docs/PAPER_MAPPING.md) for the paper-to-code
+mapping and [`docs/RELEASE_AUDIT_V0_1_0.md`](docs/RELEASE_AUDIT_V0_1_0.md) for
+the publication audit.
+
+## Licence
+
+The included software, notebooks, tests, documentation, and machine-readable
+examples are distributed under the **BSD 3-Clause License**. See [`LICENSE`](LICENSE).
+
+The licence grants copyright permissions for material actually included in this
+repository. It contains no express patent grant and grants no rights in excluded
+private research material. See [`PATENT_NOTICE.md`](PATENT_NOTICE.md) for the
+patent and research-rights boundary.
 
 ## Claim boundary
 
 This repository does not include private MP, EMK, UGD, patent, device,
-laboratory, RH, or proprietary calibration material.
+laboratory, RH, or proprietary calibration material. It does not prove an open
+conjecture, establish a new physical law, or promote finite computation into a
+continuum theorem.
 
-It does not claim to prove an open conjecture or establish a new physical law.
+The `45 x 50` collapse map in the ordered-product module is a canonical rank
+normal form. The released computation certifies the published dimensions,
+rank, blind dimension, exact split-occurrence restriction matrix and determinant;
+it does not claim to reconstruct an unpublished full coordinate matrix.
 
-Only finite, explicit, paper-facing examples will be released.
+The compatibility sign-reversal module is a self-contained finite algebraic
+witness. It demonstrates why a raw channel packet may be misleading before
+compatibility projection; it does not publish private continuum data.
 
-## Status
+## Publication status
 
-Private repository under construction. Public release will occur only after
-proof, security, intellectual-property, and reproducibility review.
+Release v0.1.0 is prepared for public inspection. Local deterministic validation
+passes with six tests and a clean working tree. The GitHub Actions workflow is
+committed for Python 3.10, 3.11 and 3.12; because private-runner jobs failed
+before executing any step, the workflow must be rerun immediately after public
+visibility is enabled. The arXiv identifier will be added after assignment.
