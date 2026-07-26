@@ -1,1 +1,0 @@
-{"a":{"birth":0,"loss":1,"rank_increment":-1,"repair_index":1},"b":{"birth":1,"loss":0,"rank_increment":1,"repair_index":-1},"ba":{"birth":1,"loss":1,"rank_increment":0,"repair_index":0},"clock_used":false,"index_additive":true,"induced_maps":{"a":[[1,1]],"b":[[1],[0]],"ba":[[1,1],[0,0]]},"repair_ranks":{"x":2,"y":1,"z":2},"schema":"rsc.target_blind_transport.v1"}
