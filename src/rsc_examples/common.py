@@ -10,12 +10,21 @@ from typing import Any
 
 def canonical_json_bytes(value: Any) -> bytes:
     """Serialize JSON deterministically for release manifests."""
-    return (json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True) + "\n").encode("utf-8")
+    return (
+        json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
+        + "\n"
+    ).encode("utf-8")
 
 
 def write_canonical_json(path: Path, value: Any) -> None:
+    """Write canonical JSON only when its bytes have actually changed."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(canonical_json_bytes(value))
+    payload = canonical_json_bytes(value)
+
+    if path.exists() and path.read_bytes() == payload:
+        return
+
+    path.write_bytes(payload)
 
 
 def sha256_file(path: Path) -> str:
