@@ -26,11 +26,13 @@ def test_target_blind_birth_loss() -> None:
 
 def test_ordered_product_50_45_5() -> None:
     result = run_ordered_product_calibration()
+    assert result["collapse_representation"] == "canonical_rank_normal_form"
     assert result["formal_dimension"] == 50
     assert result["collapsed_rank"] == 45
     assert result["blind_dimension"] == 5
     assert result["split_occurrence_determinant"] == -2592
     assert result["repaired_rank"] == 50
+    assert result["full_recovery_certified_in_canonical_coordinates"] is True
 
 
 def test_generated_ledgers() -> None:
@@ -41,6 +43,7 @@ def test_generated_ledgers() -> None:
     assert "calibration_evaluation_leakage" in result["retrospective_specification"]["violations"]
     assert result["composition"]["additive"] is True
     assert result["composition"]["inverse_consistent"] is True
+    assert result["generated_examples"]["van_der_waals_rectangle_work"] == "24*log(3)"
 
 
 def test_compatibility_sign_reversal() -> None:
