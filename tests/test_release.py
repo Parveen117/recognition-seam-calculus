@@ -12,6 +12,7 @@ def test_release_generation_is_deterministic(tmp_path: Path) -> None:
     second_manifest = generate_release(second_dir)
 
     assert first_manifest == second_manifest
+    assert first_manifest["release"] == "v0.1.0"
     assert [item["path"] for item in first_manifest["files"]] == [
         "compatibility_witness.json",
         "generated_ledgers.json",
