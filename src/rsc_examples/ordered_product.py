@@ -1,4 +1,4 @@
-"""Exact degree-five 50/45/5 ordered-product calibration."""
+"""Exact 50/45/5 invariant calibration in canonical rank coordinates."""
 
 from __future__ import annotations
 
@@ -6,10 +6,12 @@ from sympy import Matrix, eye, zeros
 
 
 def collapse_matrix() -> Matrix:
+    """Canonical normal form for a rank-45 map from dimension 50."""
     return eye(45).row_join(zeros(45, 5))
 
 
 def split_occurrence_matrix() -> Matrix:
+    """Exact split-occurrence restriction matrix displayed in the paper."""
     return Matrix(
         [
             [-6, -6, 0, 0, 0],
@@ -26,6 +28,7 @@ def full_repair_bank() -> Matrix:
 
 
 def run_ordered_product_calibration() -> dict[str, object]:
+    """Certify the published rank invariants and exact blind-kernel repair."""
     collapse = collapse_matrix()
     split = split_occurrence_matrix()
     repair = full_repair_bank()
@@ -47,6 +50,13 @@ def run_ordered_product_calibration() -> dict[str, object]:
 
     return {
         "schema": "rsc.ordered_product_50_45_5.v1",
+        "claim_boundary": (
+            "The 45-by-50 collapse map is represented in canonical rank normal form. "
+            "The released computation certifies the published dimensions, rank, blind "
+            "dimension, exact split-occurrence restriction matrix and determinant; it "
+            "does not reconstruct an unpublished full coordinate matrix."
+        ),
+        "collapse_representation": "canonical_rank_normal_form",
         "formal_dimension": 50,
         "collapsed_rank": collapse_rank,
         "blind_dimension": blind_dimension,
@@ -55,5 +65,5 @@ def run_ordered_product_calibration() -> dict[str, object]:
         "split_bank_injective_on_blind_kernel": determinant != 0,
         "minimum_full_repair_channels": blind_dimension,
         "repaired_rank": repaired_rank,
-        "full_recovery_certified": repaired_rank == 50,
+        "full_recovery_certified_in_canonical_coordinates": repaired_rank == 50,
     }
