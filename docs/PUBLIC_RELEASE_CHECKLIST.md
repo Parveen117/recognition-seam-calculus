@@ -31,7 +31,7 @@ verification that can only occur after GitHub public runners become available.
 - [x] Isolated Python 3.13 execution passes: `6 passed`.
 - [x] Python 3.10, 3.11, and 3.12 syntax parsing passes.
 - [x] Final package, citation, notebook, and evidence version set to `v0.1.0`.
-- [ ] Pull request 1 merged into `main`.
+- [x] Pull request 1 squash-merged into `main` as `3cdd4c98251dd2f5fe43faa70eccc0d5c31b47b4`.
 - [ ] Fresh local clone of `main` passes tests and regeneration.
 - [ ] Annotated tag `v0.1.0` created and pushed.
 - [ ] Repository visibility changed to public.
