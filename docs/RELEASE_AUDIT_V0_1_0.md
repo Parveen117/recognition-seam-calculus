@@ -11,6 +11,9 @@ This audit is a mathematical, code, security-scope, and metadata review. It is
 not a legal opinion. The author and repository owner has instructed that the
 bounded companion repository be prepared for public release.
 
+Pull request 1 was squash-merged into `main` as commit
+`3cdd4c98251dd2f5fe43faa70eccc0d5c31b47b4`.
+
 ## Audited scope
 
 The audit covers the Python package, tests, notebook, deterministic release
@@ -86,12 +89,11 @@ embodiments, patent claims, device architecture, or laboratory mappings.
 
 ## Remaining publication sequence
 
-1. Merge pull request 1 into `main`.
-2. Run a fresh local clone validation from `main`.
-3. Create and push annotated tag `v0.1.0`.
-4. Change repository visibility to public.
-5. Rerun the GitHub Actions workflow and require all matrix jobs to pass.
-6. Add the arXiv identifier and archival DOI later when assigned, without
+1. Run a fresh local clone validation from `main`.
+2. Create and push annotated tag `v0.1.0` at the validated `main` commit.
+3. Change repository visibility to public.
+4. Rerun the GitHub Actions workflow and require all matrix jobs to pass.
+5. Add the arXiv identifier and archival DOI later when assigned, without
    changing the frozen v0.1.0 evidence hashes.
 
 Zenodo is optional and is not a prerequisite for initial public visibility.
