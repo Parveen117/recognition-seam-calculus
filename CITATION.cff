@@ -7,5 +7,11 @@ authors:
     given-names: Monty
     orcid: "https://orcid.org/0009-0005-6948-209X"
 repository-code: "https://github.com/Parveen117/recognition-seam-calculus"
-version: "0.1.0-dev"
+version: "0.1.0-rc1"
 date-released: "2026-07-26"
+keywords:
+  - recognition seam calculus
+  - clock-free differentiation
+  - target-blind quotient
+  - stable repair
+license: "NOASSERTION"
