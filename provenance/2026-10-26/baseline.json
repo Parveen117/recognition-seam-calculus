@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "repository": "Parveen117/recognition-seam-calculus",
+  "recorded_at_utc": "2026-10-26T14:24:22.218045+00:00",
+  "scope": "Default-branch content immediately before the 2026-10-26 provenance update.",
+  "baseline_branch": "main",
+  "baseline_commit": "cafb4a5134be51df3ebd7bb2368ada6b61f1953a",
+  "baseline_tree": "470f38143c4cecb10034935c5e9ef3edcad85456",
+  "baseline_commit_url": "https://github.com/Parveen117/recognition-seam-calculus/commit/cafb4a5134be51df3ebd7bb2368ada6b61f1953a",
+  "git_object_hash_algorithm": "sha1",
+  "content_hash_algorithm": "sha256",
+  "limits": [
+    "Git timestamps are metadata, not independent trusted timestamps.",
+    "This manifest excludes its own later provenance update.",
+    "A prior DOI covers its archived version, not later commits.",
+    "Hashes establish content identity, not scientific validity, authorship adjudication, or legal priority."
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "5d63283500c75f07a692c09df5ca22733d006ded",
+      "size_bytes": 249,
+      "sha256": "d191bda86a13a50403c0ecdae57da2cb2a942673ab6bcad3f4f72e9f1968e280"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "3c19cc039ea2cb1d87e083fad7a8aec0cc5c40b7",
+      "size_bytes": 900,
+      "sha256": "c332739bbc54f61f68ed5460a9c6b6d4c2c108121288809ba61ac6a7bf5eb6fb"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "044140435d2d78f5df04db0dc2badf3e75bc6f54",
+      "size_bytes": 116,
+      "sha256": "d21d2f9e05eba5593f8ee9dcdc1be926b90f366b1f8e7e0da2664a1c15b6dd25"
+    },
+    {
+      "path": "CITATION.cff",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "d75e53027c6d07fa3e191e6d9638211eaeb414b5",
+      "size_bytes": 522,
+      "sha256": "672b7b732e29352940239c889a17d09c1ea6882504339b68d09f9b8cc09e811d"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "25580e43924f3f6eacd9f90b3dd1f84fb574e10f",
+      "size_bytes": 1519,
+      "sha256": "9da1237ed9d375d6725016edc9ac9f7fa6b7edde7993cab357c76b774730a70a"
+    },
+    {
+      "path": "PATENT_NOTICE.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "3f2bf44005a443ff858c7707f2089e941cecf8d4",
+      "size_bytes": 1129,
+      "sha256": "b850eed9e6a64adfd59ac64fa71face0a525e8da4e1804c3bbac7308e9777c68"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "b9eefcf17ac5a6b9afb987394bd4b58f3a032074",
+      "size_bytes": 3958,
+      "sha256": "2f97f8109be6fe346e36bc5103b02443d595c0283bd4b4dd0ed7b8acbee61a1f"
+    },
+    {
+      "path": "data/.gitkeep",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/CLAIM_SCOPE.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7df11c0fadb4d0f7960bddf770a233481f2ece00",
+      "size_bytes": 463,
+      "sha256": "0923078e1a385eebf5f69747c86284800dcf9dee34e1abed38e5895d5253c819"
+    },
+    {
+      "path": "docs/PAPER_MAPPING.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "4f81cb8558aa94cc1d24f212f7521ab9b861c3b9",
+      "size_bytes": 1876,
+      "sha256": "bb971c04101917d19296f5535054e0a515ae78a09217e84c886af0cda9ef6fe1"
+    },
+    {
+      "path": "docs/PUBLIC_RELEASE_CHECKLIST.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "f3039d61709f0cae1aa7ace0066e7dec12d65bf1",
+      "size_bytes": 2352,
+      "sha256": "3144a9d028aa074f2bd6257cd2310546a45af9fdee644185d285e954d2e7aadd"
+    },
+    {
+      "path": "docs/RELEASE_AUDIT_V0_1_0.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "9b80d5ea6621874a728af4b4b5d16dfb6595b37f",
+      "size_bytes": 4478,
+      "sha256": "8ae4fe6f9cfafe349085d35cbd5c6e3ac352dc175c2d6c4c2eaed1c702db7a78"
+    },
+    {
+      "path": "docs/SECURITY_AND_IP_BOUNDARY.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "712e7e2559769e3a80750300f722df2f2767515d",
+      "size_bytes": 893,
+      "sha256": "9212451cff4f58e79653e4b637248a88e4c8f200bf290acf08f0b5062b300412"
+    },
+    {
+      "path": "notebooks/.gitkeep",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "notebooks/rsc_reproducibility.ipynb",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "107b1a6b769f781ad60b0ad77638fa29f0bf88fc",
+      "size_bytes": 2748,
+      "sha256": "3c9f402e7f74030b67748b667c87d79db4c097fc98cba996c6f66ee94b01c8b6"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "96c4d9313a96804b8fc6e85656b6fd1fd22e7917",
+      "size_bytes": 753,
+      "sha256": "116b566ce9e56a5cb4eabc1448ec00d600c35ee6b96abb7e3704b3faefa652fc"
+    },
+    {
+      "path": "release/v0.1.0/compatibility_witness.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7a78460e9877c0c8d54713cc0d6bd663d55dd7cc",
+      "size_bytes": 419,
+      "sha256": "15fca42990cf9decb673684b554c33ecdcab190df6034d7ce8ff030b6a015fbf"
+    },
+    {
+      "path": "release/v0.1.0/generated_ledgers.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "635afe207d10497e6af12c6955e3b56f4428ef6f",
+      "size_bytes": 743,
+      "sha256": "758bea9461b64cca463129b318cc572f5ce6bbb21090f6bc4dc5a0065e8bb132"
+    },
+    {
+      "path": "release/v0.1.0/manifest.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "193c088223e4d5fd0ea63c6a79c447772cc8ffef",
+      "size_bytes": 723,
+      "sha256": "88d6558424098a8cffc3070d4c507c235e672d9bd0782ed4fdb6c51e8801ca30"
+    },
+    {
+      "path": "release/v0.1.0/ordered_product_calibration.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "14efc3f1c3285e6784dfeca5b72261276561b857",
+      "size_bytes": 740,
+      "sha256": "9ec06ec669caa965a67dbe4010dc26e0282c13a88590d8525083a979b4bb120c"
+    },
+    {
+      "path": "release/v0.1.0/phase_seam_holonomy.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "f109e356cc50476f58131d69a5abe9c1c65de488",
+      "size_bytes": 1477,
+      "sha256": "ba0bb5bbdfd34c081aa82db8cb28cf179cbf373fa505c4498e3572f927fb6b56"
+    },
+    {
+      "path": "release/v0.1.0/target_blind_transport.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "d9a75594371f12c1a422987d0f620acf5de88e62",
+      "size_bytes": 367,
+      "sha256": "57d2f496ee79cc5f1e63610326dd4e3b73d67493770fa171ff38179d1ffe1190"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "0d7f5c2a979b9c8e911b555cfb02b8549bc41d51",
+      "size_bytes": 37,
+      "sha256": "ce3f9543f80634db97dc35c83bf6e01d07539e89b013bed19f5a0bc51a1d6d5f"
+    },
+    {
+      "path": "scripts/.gitkeep",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "b4c075622e6fa4c2e2cfa621174ebc51546990a1",
+      "size_bytes": 34,
+      "sha256": "dfff3deacd2555dae87139562b8bf7d36193449c49767fa2f02c8045b9e95044"
+    },
+    {
+      "path": "scripts/generate_release.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e0f87e6d96250474b4ce34dece36ab6ed8996955",
+      "size_bytes": 1477,
+      "sha256": "89fd306746ee4f70d392472f8814a9ab8cf5836905b5c823a5c36638d9993e03"
+    },
+    {
+      "path": "src/rsc_examples/__init__.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "8c8a4957e9467e7e5d7dcefa310cff1f6fb19774",
+      "size_bytes": 162,
+      "sha256": "4aa4311297cf967921200c7e9fe362be4fa00d5b0860d0542df8d0d5c216b6dd"
+    },
+    {
+      "path": "src/rsc_examples/blind_transport.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "9573708c207e48ebf18a7e19ba2048c644f55eac",
+      "size_bytes": 2590,
+      "sha256": "295d1cc4b3a7df1f5329799725cc2102f4a1e4ae02c34e8046a78ac16e9124fe"
+    },
+    {
+      "path": "src/rsc_examples/common.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "8a75059ee57af7fd3e4415d573c429dafb976e05",
+      "size_bytes": 973,
+      "sha256": "f0af9fc53f9d45b5fc95b30e4b289e7fb7330d01bcf57b62391f08600ac91bad"
+    },
+    {
+      "path": "src/rsc_examples/compatibility_witness.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "55045e1d0bb5e4ea34559219a65aedd079f1c2b8",
+      "size_bytes": 1597,
+      "sha256": "9735d92cefdfed999c8e611a5414e776f69061b0b1d62f433a40b139aa6d974b"
+    },
+    {
+      "path": "src/rsc_examples/holonomy.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "81dcb25106fb66a81ee877808a2eb1bfa02bf0d4",
+      "size_bytes": 5490,
+      "sha256": "7d456c8089f368a04aabefef7d286a18a0cc755a9d10b6485404d96a26d50609"
+    },
+    {
+      "path": "src/rsc_examples/ledgers.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "a7c497c4ff51f6d141c8de919aa1d0c7d77437b2",
+      "size_bytes": 5620,
+      "sha256": "a8f81b780100a6519b0430a9526a53372983829148201d47e6319b21323bb3fc"
+    },
+    {
+      "path": "src/rsc_examples/ordered_product.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "29472ae6cd4397badd685c84f91476c731862e8f",
+      "size_bytes": 2581,
+      "sha256": "101684ff5f345c26c83e84d3f12b555380d36cde3f8ed9360907d97af4048bac"
+    },
+    {
+      "path": "src/rsc_examples/release.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "f164eb9436255e8b6d015a489bf3eb73a04734e8",
+      "size_bytes": 751,
+      "sha256": "51bdba2f489de6b25efb8069c2c1de3cc736bba4af2264779986788c7520a2d1"
+    },
+    {
+      "path": "tests/__init__.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_examples.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "1e9f8c98fb3aed216ead39d53e988c12ed426738",
+      "size_bytes": 2476,
+      "sha256": "c38a0912ef6d813bb6339290b9132fddb65e312c027a451ba084ad8cf50dbdc6"
+    },
+    {
+      "path": "tests/test_release.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "151816a6b869d5fa7c93c18e649822df57e9e164",
+      "size_bytes": 940,
+      "sha256": "20fdae0da7de42cb5388e2316d142d52db029fa07fe3cd5d667c7896323ad2f9"
+    }
+  ],
+  "published_releases": [
+    {
+      "tag": "v0.1.0",
+      "published_at": "2026-07-26T10:24:28Z",
+      "url": "https://github.com/Parveen117/recognition-seam-calculus/releases/tag/v0.1.0",
+      "immutable": false,
+      "tag_object": {
+        "sha": "67d5743aa2b5da53325f8f076b157a7c797ad27c",
+        "type": "tag",
+        "url": "https://api.github.com/repos/Parveen117/recognition-seam-calculus/git/tags/67d5743aa2b5da53325f8f076b157a7c797ad27c"
+      }
+    },
+    {
+      "tag": "v0.1.1",
+      "published_at": "2026-07-26T10:32:45Z",
+      "url": "https://github.com/Parveen117/recognition-seam-calculus/releases/tag/v0.1.1",
+      "immutable": false,
+      "tag_object": {
+        "sha": "cafb4a5134be51df3ebd7bb2368ada6b61f1953a",
+        "type": "commit",
+        "url": "https://api.github.com/repos/Parveen117/recognition-seam-calculus/git/commits/cafb4a5134be51df3ebd7bb2368ada6b61f1953a"
+      }
+    },
+    {
+      "tag": "V3.0.1",
+      "published_at": "2026-08-04T05:12:36Z",
+      "url": "https://github.com/Parveen117/recognition-seam-calculus/releases/tag/V3.0.1",
+      "immutable": false,
+      "tag_object": {
+        "sha": "cafb4a5134be51df3ebd7bb2368ada6b61f1953a",
+        "type": "commit",
+        "url": "https://api.github.com/repos/Parveen117/recognition-seam-calculus/git/commits/cafb4a5134be51df3ebd7bb2368ada6b61f1953a"
+      }
+    }
+  ],
+  "zenodo_archive": {
+    "repository": "Parveen117/recognition-seam-calculus",
+    "record_id": 21784741,
+    "doi": "10.5281/zenodo.21784741",
+    "concept_doi": "10.5281/zenodo.21597453",
+    "version": "V3.0.1",
+    "record_created_at": "2026-08-04T05:12:40.570171+00:00",
+    "record_modified_at": "2026-08-04T05:12:40.805955+00:00",
+    "metadata_license": {
+      "id": "bsd-3-clause"
+    },
+    "record_url": "https://zenodo.org/records/21784741",
+    "metadata_url": "https://zenodo.org/api/records/21784741",
+    "archive_files": [
+      {
+        "filename": "Parveen117/recognition-seam-calculus-V3.0.1.zip",
+        "size_bytes": 31622,
+        "download_url": "https://zenodo.org/api/records/21784741/files/Parveen117/recognition-seam-calculus-V3.0.1.zip/content",
+        "zenodo_checksum": "md5:43af6f586f4a3a6f85c91e9b697e36cb",
+        "sha256": "2f494484b3b9135582b7f9dc658c53a9a141250f448292c670f457f1e60a1525",
+        "git_blob_comparison": {
+          "matched": true,
+          "files_checked": 37,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    ],
+    "verification_time": "2026-10-26T14:20:50.817039+00:00",
+    "release_commit": "cafb4a5134be51df3ebd7bb2368ada6b61f1953a",
+    "status": "verified"
+  }
+}

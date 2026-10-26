@@ -1,5 +1,8 @@
 # Recognition-Seam Calculus
 
+> **Research record:** [Dated snapshot, content hashes and archive links](RESEARCH_PROVENANCE.md) · [Canonical repository governance](GOVERNANCE.md). Cite the exact version used.
+
+
 Computational companion to:
 
 **Recognition-Seam Calculus Without an External Clock: Transition Differentials,
